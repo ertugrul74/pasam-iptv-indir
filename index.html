@@ -187,7 +187,7 @@
     /* Download Cards Grid */
     .dl-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 20px;
       align-items: stretch;
     }
@@ -626,6 +626,32 @@
           </a>
         </article>
 
+        <!-- Apple TV (tvOS) IPTV -->
+        <article class="dl-card">
+          <div class="dl-top">
+            <div class="dl-icon">🍎</div>
+            <span class="ver-pill" id="tvos-ver-pill">v2.6.0 • Apple TV</span>
+          </div>
+          <h3>Paşam IPTV Player (tvOS)</h3>
+          <div class="dl-platform">Apple TV 4K / HD (tvOS 16+) • .IPA Paketi</div>
+          <p class="dl-desc">
+            Apple TV 4K için Siri Remote odaklı Netflix arayüzlü, QR kodla telefon/PC'den tek tıkla liste gönderen yerel tvOS uygulaması.
+          </p>
+          <ul class="dl-list">
+            <li>Çift oynatıcı motoru: <strong>VLCKit</strong> (TS/MKV/HLS) ve <strong>Apple AVPlayer</strong></li>
+            <li>QR Kod ile telefondan veya PC tarayıcısından Xtream / M3U / yerel .m3u aktarma</li>
+            <li>Otomatik .m3u8 ↔ .ts geçişi, XMLTV EPG, Hızlı Kanal Listesi ve Ses/Altyazı seçimi</li>
+            <li>Windows'tan Mac olmadan <strong>atvloadly</strong> / <strong>Sidelight</strong> ile kablosuz kurulum</li>
+          </ul>
+          <div class="dl-meta">
+            <span>Dosya: PasamIPTVPlayer-AppleTV.ipa</span>
+            <span id="tvos-size">Derlenince hazır</span>
+          </div>
+          <a id="tvos-dl-btn" class="btn-dl btn-dl-glass" href="https://github.com/ertugrul74/pasam-iptv-indir/releases/latest/download/PasamIPTVPlayer-AppleTV.ipa">
+            ⬇ Apple TV İçin İndir (.ipa)
+          </a>
+        </article>
+
         <!-- Android PDF Reader -->
         <article class="dl-card">
           <div class="dl-top">
@@ -706,6 +732,7 @@
           <button class="guide-tab active" data-tab="win">💻 Windows (PC)</button>
           <button class="guide-tab" data-tab="and">📱 Android Telefon / Tablet</button>
           <button class="guide-tab" data-tab="tv">📺 Android TV / TV Box</button>
+          <button class="guide-tab" data-tab="atv">🍎 Apple TV 4K (Windows'tan)</button>
         </div>
 
         <div id="tab-win" class="guide-panel active">
@@ -740,6 +767,18 @@
             <strong>Kolay Giriş İpucu:</strong> Uzun M3U veya Xtream linklerini TV kumandasıyla yazmak yerine Google TV mobil uygulaması klavyesiyle yapıştırabilir veya USB üzerinden <code>.m3u</code> dosyanızı seçebilirsiniz.
           </div>
         </div>
+
+        <div id="tab-atv" class="guide-panel">
+          <ol class="steps-list">
+            <li><span class="step-num">1</span><div>Windows bilgisayarınıza ücretsiz ve açık kaynak <a href="https://github.com/bitxeno/atvloadly/releases/latest" target="_blank" style="color:#38BDF8;text-decoration:underline;"><strong>atvloadly</strong></a> (veya <a href="https://github.com/second-light/Sidelight/releases/latest" target="_blank" style="color:#38BDF8;text-decoration:underline;"><strong>Sidelight</strong></a>) programını kurun ve yukarıdan <code>PasamIPTVPlayer-AppleTV.ipa</code> dosyasını indirin.</div></li>
+            <li><span class="step-num">2</span><div>Apple TV 4K ile Windows PC'nin aynı Wi-Fi ağında olduğundan emin olun. Apple TV'de <em>Ayarlar → Kumandalar ve Aygıtlar → Remote Uygulaması ve Aygıtlar</em> ekranını açıp program üzerinden kablosuz eşleştirin (USB kablo ve Mac gerekmez).</div></li>
+            <li><span class="step-num">3</span><div>Apple ID'nizle <code>PasamIPTVPlayer-AppleTV.ipa</code> dosyasını yükleyin ve <strong>Auto Refresh (Otomatik Yenileme)</strong> seçeneğini açık bırakın — böylece uygulama 7 gün dolmadan arka planda sessizce yenilenir ve verileriniz silinmez.</div></li>
+            <li><span class="step-num">4</span><div>Apple TV'de Paşam IPTV açıldığında <strong>+ Ekle → Telefondan / PC'den Ekle (QR Kod)</strong> ile kumandayla uğraşmadan Xtream/M3U listenizi anında gönderin.</div></li>
+          </ol>
+          <div class="tip-box">
+            <strong>7 Gün Kuralı İpucu:</strong> Ücretsiz Apple ID ile kurulumda Windows PC'nin haftada en az bir kez aynı Wi-Fi'da açık olması otomatik yenileme için yeterlidir. Uygulama güncellenirken veya yenilenirken IPTV listeleriniz ve favorileriniz korunur.
+          </div>
+        </div>
       </div>
     </section>
 
@@ -751,7 +790,7 @@
       <div class="faq-list">
         <details class="faq-item" open>
           <summary>Uygulamalar gerçekten ücretsiz ve reklamsız mı?</summary>
-          <p>Evet. Paşam IPTV Player (Windows ve Android) ile PDF Okuyucu tamamen ücretsizdir; uygulama içi reklam, üyelik duvarı veya gizli ücretlendirme bulunmaz.</p>
+          <p>Evet. Paşam IPTV Player (Windows, Android ve Apple TV) ile PDF Okuyucu tamamen ücretsizdir; uygulama içi reklam, üyelik duvarı veya gizli ücretlendirme bulunmaz.</p>
         </details>
         <details class="faq-item">
           <summary>Paşam IPTV Player içinde hazır kanallar veya filmler geliyor mu?</summary>
@@ -790,6 +829,11 @@
           <button class="btn-copy-hash" id="copy-and" data-hash="35633112a35373522698775e6d1a81c407984a1abcd537694e78db1b5a83303d">Kopyala</button>
         </div>
         <div class="hash-row">
+          <span class="hash-name">PasamIPTVPlayer-AppleTV.ipa</span>
+          <span class="hash-val" id="hash-tvos">İlk GitHub Actions derlemesi tamamlandığında otomatik güncellenir</span>
+          <button class="btn-copy-hash" id="copy-tvos" data-hash="">Kopyala</button>
+        </div>
+        <div class="hash-row">
           <span class="hash-name">PDFOkuyucu.apk</span>
           <span class="hash-val" id="hash-pdf">e42deed1fb1ef1214bc4a45f9358d050f04491a6638fa0703d3dc59d635ab9a9</span>
           <button class="btn-copy-hash" id="copy-pdf" data-hash="e42deed1fb1ef1214bc4a45f9358d050f04491a6638fa0703d3dc59d635ab9a9">Kopyala</button>
@@ -821,6 +865,7 @@
     // SHA-256 kopyalama butonları
     document.querySelectorAll('.btn-copy-hash').forEach(btn => {
       btn.addEventListener('click', async () => {
+        if (!btn.dataset.hash) return;
         try {
           await navigator.clipboard.writeText(btn.dataset.hash);
           const orig = btn.textContent;
@@ -850,12 +895,18 @@
         const tag = release.tag_name || '';
         const winMatch = title.match(/Windows\s+v?([0-9.]+)/i);
         const andMatch = title.match(/Android\s+v?([0-9.]+)/i);
+        const tvosMatch = title.match(/Apple\s*TV\s+v?([0-9.]+)/i);
         const winVer = winMatch ? 'v' + winMatch[1] : tag;
         const andVer = andMatch ? 'v' + andMatch[1] : '';
+        const tvosVer = tvosMatch ? 'v' + tvosMatch[1] : '';
 
         if (winVer && andVer) {
           const heroPill = document.getElementById('hero-version-pill');
-          if (heroPill) heroPill.textContent = `🎬 Yeni Sürüm Yayında • Windows ${winVer} & Android ${andVer}`;
+          if (heroPill) {
+            heroPill.textContent = tvosVer
+              ? `🎬 Yeni Sürüm Yayında • Windows ${winVer}, Android ${andVer} & Apple TV ${tvosVer}`
+              : `🎬 Yeni Sürüm Yayında • Windows ${winVer} & Android ${andVer}`;
+          }
         }
         if (winVer) {
           const el = document.getElementById('win-ver-pill');
@@ -865,6 +916,10 @@
           const el = document.getElementById('and-ver-pill');
           if (el) el.textContent = `${andVer} • Android`;
         }
+        if (tvosVer) {
+          const el = document.getElementById('tvos-ver-pill');
+          if (el) el.textContent = `${tvosVer} • Apple TV`;
+        }
         if (tag) {
           const sub = document.getElementById('hash-subtitle');
           if (sub) sub.textContent = `Sürüm ${tag} resmi dağıtım dosyalarının bütünlük kodları`;
@@ -873,6 +928,7 @@
         const assetMap = {
           'PasamIPTVPlayer-Windows.exe': { btn: 'win-dl-btn', size: 'win-size', hash: 'hash-win', copy: 'copy-win' },
           'PasamIPTVPlayer.apk': { btn: 'and-dl-btn', size: 'and-size', hash: 'hash-and', copy: 'copy-and' },
+          'PasamIPTVPlayer-AppleTV.ipa': { btn: 'tvos-dl-btn', size: 'tvos-size', hash: 'hash-tvos', copy: 'copy-tvos' },
           'PDFOkuyucu.apk': { btn: 'pdf-dl-btn', size: 'pdf-size', hash: 'hash-pdf', copy: 'copy-pdf' }
         };
 
