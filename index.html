@@ -557,7 +557,7 @@
   <main class="container">
     <!-- Hero -->
     <section class="hero">
-      <div class="hero-pill">🎬 Yeni Sürüm Yayında • Windows v2.6.0 &amp; Android v2.5.0</div>
+      <div class="hero-pill" id="hero-version-pill">🎬 Yeni Sürüm Yayında • Windows v2.6.0 &amp; Android v2.5.0</div>
       <h1>Sinema Kalitesinde <span>Paşam IPTV Player</span><br />ve Hafif PDF Okuyucu</h1>
       <p>
         Windows bilgisayar, Android telefon, tablet ve Android TV cihazlarınız için Netflix tarzı modern arayüzlü,
@@ -578,7 +578,7 @@
         <article class="dl-card featured">
           <div class="dl-top">
             <div class="dl-icon">💻</div>
-            <span class="ver-pill">v2.6.0 • Windows</span>
+            <span class="ver-pill" id="win-ver-pill">v2.6.0 • Windows</span>
           </div>
           <h3>Paşam IPTV Player</h3>
           <div class="dl-platform">Windows 10 / 11 (64-bit) • Kurulumsuz Taşınabilir .EXE</div>
@@ -593,9 +593,9 @@
           </ul>
           <div class="dl-meta">
             <span>Dosya: PasamIPTVPlayer-Windows.exe</span>
-            <span>77,3 MB</span>
+            <span id="win-size">77,3 MB</span>
           </div>
-          <a class="btn-dl btn-dl-red" href="https://github.com/ertugrul74/pasam-iptv-indir/releases/download/v2.6.0/PasamIPTVPlayer-Windows.exe">
+          <a id="win-dl-btn" class="btn-dl btn-dl-red" href="https://github.com/ertugrul74/pasam-iptv-ve-pdf/releases/latest/download/PasamIPTVPlayer-Windows.exe">
             ⬇ Windows İçin İndir (.exe)
           </a>
         </article>
@@ -604,7 +604,7 @@
         <article class="dl-card">
           <div class="dl-top">
             <div class="dl-icon">📺</div>
-            <span class="ver-pill">v2.5.0 • Android</span>
+            <span class="ver-pill" id="and-ver-pill">v2.5.0 • Android</span>
           </div>
           <h3>Paşam IPTV Player</h3>
           <div class="dl-platform">Android 7.0+ • Telefon, Katlanabilir, Tablet &amp; Android TV</div>
@@ -619,9 +619,9 @@
           </ul>
           <div class="dl-meta">
             <span>Dosya: PasamIPTVPlayer.apk</span>
-            <span>7,9 MB</span>
+            <span id="and-size">7,9 MB</span>
           </div>
-          <a class="btn-dl btn-dl-glass" href="https://github.com/ertugrul74/pasam-iptv-indir/releases/download/v2.6.0/PasamIPTVPlayer.apk">
+          <a id="and-dl-btn" class="btn-dl btn-dl-glass" href="https://github.com/ertugrul74/pasam-iptv-ve-pdf/releases/latest/download/PasamIPTVPlayer.apk">
             ⬇ Android İçin İndir (.apk)
           </a>
         </article>
@@ -645,9 +645,9 @@
           </ul>
           <div class="dl-meta">
             <span>Dosya: PDFOkuyucu.apk</span>
-            <span>45,6 KB</span>
+            <span id="pdf-size">45,6 KB</span>
           </div>
-          <a class="btn-dl btn-dl-glass" href="https://github.com/ertugrul74/pasam-iptv-indir/releases/download/v2.6.0/PDFOkuyucu.apk">
+          <a id="pdf-dl-btn" class="btn-dl btn-dl-glass" href="https://github.com/ertugrul74/pasam-iptv-ve-pdf/releases/latest/download/PDFOkuyucu.apk">
             ⬇ PDF Okuyucu İndir (.apk)
           </a>
         </article>
@@ -776,23 +776,23 @@
     <section class="section" style="padding-top: 20px;">
       <div class="section-head">
         <h2>Dosya Doğrulama (SHA-256)</h2>
-        <p>Sürüm v2.6.0 resmi dağıtım dosyalarının bütünlük kodları</p>
+        <p id="hash-subtitle">Sürüm v2.6.0 resmi dağıtım dosyalarının bütünlük kodları</p>
       </div>
       <div class="hash-box">
         <div class="hash-row">
           <span class="hash-name">PasamIPTVPlayer-Windows.exe</span>
-          <span class="hash-val">b1d18e7795c8b28cfaad4551773d984f5a0aaf8bae840ed3b4b2cd17d35a2135</span>
-          <button class="btn-copy-hash" data-hash="b1d18e7795c8b28cfaad4551773d984f5a0aaf8bae840ed3b4b2cd17d35a2135">Kopyala</button>
+          <span class="hash-val" id="hash-win">b1d18e7795c8b28cfaad4551773d984f5a0aaf8bae840ed3b4b2cd17d35a2135</span>
+          <button class="btn-copy-hash" id="copy-win" data-hash="b1d18e7795c8b28cfaad4551773d984f5a0aaf8bae840ed3b4b2cd17d35a2135">Kopyala</button>
         </div>
         <div class="hash-row">
           <span class="hash-name">PasamIPTVPlayer.apk</span>
-          <span class="hash-val">35633112a35373522698775e6d1a81c407984a1abcd537694e78db1b5a83303d</span>
-          <button class="btn-copy-hash" data-hash="35633112a35373522698775e6d1a81c407984a1abcd537694e78db1b5a83303d">Kopyala</button>
+          <span class="hash-val" id="hash-and">35633112a35373522698775e6d1a81c407984a1abcd537694e78db1b5a83303d</span>
+          <button class="btn-copy-hash" id="copy-and" data-hash="35633112a35373522698775e6d1a81c407984a1abcd537694e78db1b5a83303d">Kopyala</button>
         </div>
         <div class="hash-row">
           <span class="hash-name">PDFOkuyucu.apk</span>
-          <span class="hash-val">e42deed1fb1ef1214bc4a45f9358d050f04491a6638fa0703d3dc59d635ab9a9</span>
-          <button class="btn-copy-hash" data-hash="e42deed1fb1ef1214bc4a45f9358d050f04491a6638fa0703d3dc59d635ab9a9">Kopyala</button>
+          <span class="hash-val" id="hash-pdf">e42deed1fb1ef1214bc4a45f9358d050f04491a6638fa0703d3dc59d635ab9a9</span>
+          <button class="btn-copy-hash" id="copy-pdf" data-hash="e42deed1fb1ef1214bc4a45f9358d050f04491a6638fa0703d3dc59d635ab9a9">Kopyala</button>
         </div>
       </div>
 
@@ -804,7 +804,7 @@
 
   <footer>
     <p><strong>Paşam IPTV Player &amp; PDF Okuyucu</strong> — Resmi İndirme Merkezi</p>
-    <p style="margin-top:6px;">Tüm sürümler: <a href="https://github.com/ertugrul74/pasam-iptv-indir/releases" style="color:#FF8A90;text-decoration:underline;">GitHub Releases</a></p>
+    <p style="margin-top:6px;">Tüm sürümler: <a href="https://github.com/ertugrul74/pasam-iptv-ve-pdf/releases" style="color:#FF8A90;text-decoration:underline;">GitHub Releases</a></p>
   </footer>
 
   <script>
@@ -829,6 +829,72 @@
         } catch {}
       });
     });
+
+    // En güncel sürüm bilgilerini GitHub Releases'tan otomatik çek
+    (async function syncLatestRelease() {
+      const formatSize = bytes => {
+        if (!bytes || bytes <= 0) return '';
+        if (bytes >= 1024 * 1024) {
+          return (bytes / (1024 * 1024)).toFixed(1).replace('.', ',') + ' MB';
+        }
+        return (bytes / 1024).toFixed(1).replace('.', ',') + ' KB';
+      };
+
+      try {
+        const res = await fetch('https://api.github.com/repos/ertugrul74/pasam-iptv-ve-pdf/releases/latest', {
+          headers: { Accept: 'application/vnd.github+json' }
+        });
+        if (!res.ok) return;
+        const release = await res.json();
+        const title = release.name || '';
+        const tag = release.tag_name || '';
+        const winMatch = title.match(/Windows\s+v?([0-9.]+)/i);
+        const andMatch = title.match(/Android\s+v?([0-9.]+)/i);
+        const winVer = winMatch ? 'v' + winMatch[1] : tag;
+        const andVer = andMatch ? 'v' + andMatch[1] : '';
+
+        if (winVer && andVer) {
+          const heroPill = document.getElementById('hero-version-pill');
+          if (heroPill) heroPill.textContent = `🎬 Yeni Sürüm Yayında • Windows ${winVer} & Android ${andVer}`;
+        }
+        if (winVer) {
+          const el = document.getElementById('win-ver-pill');
+          if (el) el.textContent = `${winVer} • Windows`;
+        }
+        if (andVer) {
+          const el = document.getElementById('and-ver-pill');
+          if (el) el.textContent = `${andVer} • Android`;
+        }
+        if (tag) {
+          const sub = document.getElementById('hash-subtitle');
+          if (sub) sub.textContent = `Sürüm ${tag} resmi dağıtım dosyalarının bütünlük kodları`;
+        }
+
+        const assetMap = {
+          'PasamIPTVPlayer-Windows.exe': { btn: 'win-dl-btn', size: 'win-size', hash: 'hash-win', copy: 'copy-win' },
+          'PasamIPTVPlayer.apk': { btn: 'and-dl-btn', size: 'and-size', hash: 'hash-and', copy: 'copy-and' },
+          'PDFOkuyucu.apk': { btn: 'pdf-dl-btn', size: 'pdf-size', hash: 'hash-pdf', copy: 'copy-pdf' }
+        };
+
+        for (const asset of (release.assets || [])) {
+          const cfg = assetMap[asset.name];
+          if (!cfg) continue;
+          const btnEl = document.getElementById(cfg.btn);
+          if (btnEl && asset.browser_download_url) btnEl.href = asset.browser_download_url;
+          const sizeEl = document.getElementById(cfg.size);
+          if (sizeEl && asset.size) sizeEl.textContent = formatSize(asset.size);
+          if (asset.digest && asset.digest.startsWith('sha256:')) {
+            const sha = asset.digest.slice(7);
+            const hashEl = document.getElementById(cfg.hash);
+            const copyEl = document.getElementById(cfg.copy);
+            if (hashEl) hashEl.textContent = sha;
+            if (copyEl) copyEl.dataset.hash = sha;
+          }
+        }
+      } catch {
+        // Fallback: sayfadaki varsayılan /releases/latest/download/ linkleri zaten günceldir
+      }
+    })();
   </script>
 </body>
 </html>
