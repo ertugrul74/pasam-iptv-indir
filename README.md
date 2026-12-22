@@ -6,11 +6,11 @@ Uygulamaları doğrudan ve ücretsiz olarak indirmek için resmi indirme sayfas�
 
 ---
 
-### Doğrudan İndirme Bağlantıları (v2.8.0)
+### Doğrudan İndirme Bağlantıları
 
 | Uygulama | Platform | Sürüm | Boyut | İndir |
 | :--- | :--- | :---: | :---: | :--- |
-| **Paşam IPTV Player** | Windows 10 / 11 (64-bit, Tek tıkla kurulum `.exe`) | `v2.8.0` | 87,3 MB | [PasamIPTVPlayer-Windows.exe](https://github.com/ertugrul74/pasam-iptv-indir/releases/latest/download/PasamIPTVPlayer-Windows.exe) |
+| **Paşam IPTV Player** | Windows 10 / 11 (64-bit, Tek tıkla kurulum `.exe`) | `v2.8.1` | 87,3 MB | [PasamIPTVPlayer-Windows.exe](https://github.com/ertugrul74/pasam-iptv-indir/releases/latest/download/PasamIPTVPlayer-Windows.exe) |
 | **Paşam IPTV Player** | Android Telefon, Tablet & Android TV (`.apk`) | `v2.8.0` | 7,9 MB | [PasamIPTVPlayer.apk](https://github.com/ertugrul74/pasam-iptv-indir/releases/latest/download/PasamIPTVPlayer.apk) |
 | **PDF Okuyucu** | Android 7.0+ (`.apk`) | `v1.0.0` | 45,6 KB | [PDFOkuyucu.apk](https://github.com/ertugrul74/pasam-iptv-indir/releases/latest/download/PDFOkuyucu.apk) |
 
