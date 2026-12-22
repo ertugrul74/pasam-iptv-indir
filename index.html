@@ -557,7 +557,7 @@
   <main class="container">
     <!-- Hero -->
     <section class="hero">
-      <div class="hero-pill" id="hero-version-pill">🎬 Yeni Sürüm Yayında • Windows v2.8.2, Android v2.8.0 &amp; Apple TV v2.8.0</div>
+      <div class="hero-pill" id="hero-version-pill">🎬 Yeni Sürüm Yayında • Windows v2.8.2, Android v2.8.0 &amp; Apple TV v2.8.1</div>
       <h1>Sinema Kalitesinde <span>Paşam IPTV Player</span><br />ve Hafif PDF Okuyucu</h1>
       <p>
         Windows bilgisayar, Android telefon/tablet/TV ve Apple TV 4K cihazlarınız için Netflix tarzı modern arayüzlü,
@@ -631,7 +631,7 @@
         <article class="dl-card">
           <div class="dl-top">
             <div class="dl-icon">🍎</div>
-            <span class="ver-pill" id="tvos-ver-pill">v2.8.0 • Apple TV</span>
+            <span class="ver-pill" id="tvos-ver-pill">v2.8.1 • Apple TV</span>
           </div>
           <h3>Paşam IPTV Player (tvOS)</h3>
           <div class="dl-platform">Apple TV 4K / HD (tvOS 16+) • .IPA Paketi</div>
@@ -640,15 +640,17 @@
           </p>
           <ul class="dl-list">
             <li>Çift oynatıcı motoru: <strong>VLCKit</strong> (TS/MKV/HLS) ve <strong>Apple AVPlayer</strong></li>
+            <li>Kopan veya donan yayına <strong>otomatik yeniden bağlanma</strong> ve kaldığın yerden devam</li>
+            <li>Dizilerde <strong>otomatik sonraki bölüm</strong> ve izlendi işareti</li>
             <li>QR Kod ile telefondan veya PC tarayıcısından Xtream / M3U / yerel .m3u aktarma</li>
             <li>Kategorilerde <strong>Eklenme Tarihi</strong>, <strong>Film Tarihi</strong>, IMDb Puanı ve A→Z sıralama</li>
             <li>Windows'tan Mac olmadan <strong>atvloadly</strong> / <strong>Sidelight</strong> ile kablosuz kurulum</li>
           </ul>
           <div class="dl-meta">
             <span>Dosya: PasamIPTVPlayer-AppleTV.ipa</span>
-            <span id="tvos-size">15,8 MB</span>
+            <span id="tvos-size">15,9 MB</span>
           </div>
-          <a id="tvos-dl-btn" class="btn-dl btn-dl-glass" href="https://github.com/ertugrul74/pasam-iptv-indir/releases/latest/download/PasamIPTVPlayer-AppleTV.ipa">
+          <a id="tvos-dl-btn" class="btn-dl btn-dl-glass" href="PasamIPTVPlayer-AppleTV.ipa" download>
             ⬇ Apple TV İçin İndir (.ipa)
           </a>
         </article>
@@ -831,8 +833,8 @@
         </div>
         <div class="hash-row">
           <span class="hash-name">PasamIPTVPlayer-AppleTV.ipa</span>
-          <span class="hash-val" id="hash-tvos">2cc8c5a5d0ea4a46a4671487aeb4ac55720027541c25c934d6df7dadb56f9e56</span>
-          <button class="btn-copy-hash" id="copy-tvos" data-hash="2cc8c5a5d0ea4a46a4671487aeb4ac55720027541c25c934d6df7dadb56f9e56">Kopyala</button>
+          <span class="hash-val" id="hash-tvos">f3500028313db83affe07c9eb447ed72471b94d8c4b881f6ae0015d38b6ce888</span>
+          <button class="btn-copy-hash" id="copy-tvos" data-hash="f3500028313db83affe07c9eb447ed72471b94d8c4b881f6ae0015d38b6ce888">Kopyala</button>
         </div>
         <div class="hash-row">
           <span class="hash-name">PDFOkuyucu.apk</span>
@@ -902,9 +904,15 @@
           'PDFOkuyucu.apk': { btn: 'pdf-dl-btn', size: 'pdf-size', hash: 'hash-pdf', copy: 'copy-pdf' }
         };
 
+        // Apple TV dosyası bu sitede duruyor; Releases aynı ya da daha yeni bir sürüm sunana dek o kullanılır
+        const siteTvosVer = '2.8.1';
+        const isOlder = (a, b) => a.localeCompare(b, undefined, { numeric: true }) < 0;
+        const releaseTvos = (release.name || '').match(/Apple\s*TV\s+v?([0-9.]+)/i);
+        const keepSiteTvos = !releaseTvos || isOlder(releaseTvos[1], siteTvosVer);
+
         for (const asset of assets) {
           const cfg = assetMap[asset.name];
-          if (!cfg) continue;
+          if (!cfg || (keepSiteTvos && asset.name === 'PasamIPTVPlayer-AppleTV.ipa')) continue;
           const btnEl = document.getElementById(cfg.btn);
           if (btnEl && asset.browser_download_url) btnEl.href = asset.browser_download_url;
           const sizeEl = document.getElementById(cfg.size);
@@ -924,17 +932,14 @@
         const tag = release.tag_name || '';
         const winMatch = title.match(/Windows\s+v?([0-9.]+)/i);
         const andMatch = title.match(/Android\s+v?([0-9.]+)/i);
-        const tvosMatch = title.match(/Apple\s*TV\s+v?([0-9.]+)/i);
         const winVer = winMatch ? 'v' + winMatch[1] : tag;
         const andVer = andMatch ? 'v' + andMatch[1] : '';
-        const tvosVer = tvosMatch ? 'v' + tvosMatch[1] : '';
+        const tvosVer = 'v' + (keepSiteTvos ? siteTvosVer : releaseTvos[1]);
 
         if (winVer && andVer) {
           const heroPill = document.getElementById('hero-version-pill');
           if (heroPill) {
-            heroPill.textContent = tvosVer
-              ? `🎬 Yeni Sürüm Yayında • Windows ${winVer}, Android ${andVer} & Apple TV ${tvosVer}`
-              : `🎬 Yeni Sürüm Yayında • Windows ${winVer} & Android ${andVer}`;
+            heroPill.textContent = `🎬 Yeni Sürüm Yayında • Windows ${winVer}, Android ${andVer} & Apple TV ${tvosVer}`;
           }
         }
         if (winVer) {
@@ -945,10 +950,8 @@
           const el = document.getElementById('and-ver-pill');
           if (el) el.textContent = `${andVer} • Android`;
         }
-        if (tvosVer) {
-          const el = document.getElementById('tvos-ver-pill');
-          if (el) el.textContent = `${tvosVer} • Apple TV`;
-        }
+        const tvosPill = document.getElementById('tvos-ver-pill');
+        if (tvosPill) tvosPill.textContent = `${tvosVer} • Apple TV`;
         if (tag) {
           const sub = document.getElementById('hash-subtitle');
           if (sub) sub.textContent = `Sürüm ${tag} resmi dağıtım dosyalarının bütünlük kodları`;
